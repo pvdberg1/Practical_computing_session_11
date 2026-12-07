@@ -1,4 +1,0 @@
-__pycache__/
-results/
-*.prof
-Session_11_Practical_Instructor/
